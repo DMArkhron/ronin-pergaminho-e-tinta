@@ -25,7 +25,7 @@ Prepare encontros com inimigos, retratos e tokens já vinculados. Consulte equip
 
 | Requisito | Versão |
 |---|---|
-| Foundry VTT | 13 |
+| Foundry VTT | 13 e 14 |
 | Sistema RONIN | 1.3.1 |
 
 O Pergaminho e Tinta é um **módulo complementar** e requer o [sistema RONIN](https://github.com/andrewschetera/ronin-foundryvtt) instalado.
@@ -41,6 +41,8 @@ O Pergaminho e Tinta é um **módulo complementar** e requer o [sistema RONIN](h
 ```text
 https://github.com/DMArkhron/ronin-pergaminho-e-tinta/releases/latest/download/module.json
 ```
+
+Para montar a distribuição 2.11.0, sobreponha `module.json`, `package.json` e os arquivos modificados de `scripts/` ao conteúdo do ZIP 2.10.7. Os demais scripts, mídias e compêndios vêm do ZIP original. Anexe o novo ZIP e `module.json` à release `v2.11.0`.
 
 ## 🎮 Primeiros passos
 
