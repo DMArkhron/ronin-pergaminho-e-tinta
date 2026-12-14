@@ -1,0 +1,12 @@
+{
+  "name": "ronin-pergaminho-e-tinta",
+  "version": "2.11.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "3.0.4"
+  }
+}
